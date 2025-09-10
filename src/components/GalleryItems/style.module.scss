@@ -1,0 +1,72 @@
+.wrapper {
+  position: relative;
+  padding: 1rem;
+}
+
+.filters {
+  margin-bottom: 1rem;
+  display: flex;
+  gap: 1rem;
+
+  button {
+    padding: 0.5rem 1rem;
+    border: none;
+    background: #eee;
+    cursor: pointer;
+    border-radius: 6px;
+
+    &.active {
+      background: #333;
+      color: #fff;
+    }
+  }
+}
+
+.controls {
+  margin-bottom: 1rem;
+  display: flex;
+  gap: 1rem;
+
+  button {
+    padding: 0.5rem 1rem;
+    border: none;
+    background: #ccc;
+    cursor: pointer;
+    border-radius: 6px;
+
+    &:hover {
+      background: #999;
+      color: #fff;
+    }
+  }
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+  gap: 6px;
+}
+
+.img {
+  overflow: hidden;
+  border-radius: 4px;
+
+  img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+  }
+}
+
+.dragLayer {
+  position: fixed;
+  inset: 0;
+  display: none;
+  cursor: grab;
+  z-index: 10;
+
+  &.active {
+    cursor: grabbing;
+  }
+}

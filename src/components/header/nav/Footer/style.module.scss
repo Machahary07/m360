@@ -1,0 +1,55 @@
+.footer{
+    display: flex;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    font-size: 12px;
+    text-transform: uppercase;
+    margin-top: 40px;
+
+    ul{
+        width: 50%;
+        margin-top: 10px;
+        overflow: hidden;
+        list-style-type: none;
+        padding: 0;
+    }
+
+    li{
+        color: black;
+        font-weight: 500;
+        
+        span{
+            color: #9f9689;
+        }
+    }
+
+    .socialIcons {
+        display: flex;
+        gap: 15px;
+        margin-top: 5px;
+
+        a {
+            color: black;
+            transition: color 0.3s ease;
+
+            &:hover {
+                color: #9f9689;
+            }
+
+            svg {
+                width: 16px;
+                height: 16px;
+            }
+        }
+    }
+}
+
+@media only screen and (min-width: 1000px) {
+    .footer{
+        justify-content: space-between;
+
+        ul{
+            width: auto
+        }
+    }
+}
