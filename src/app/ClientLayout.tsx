@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import PageLoader from '@/components/PageLoader';
-import Header from '@/components/Header';
+import Header from '@/components/header';
 
 export default function ClientLayout({ children }: { children: React.ReactNode }) {
   const [showLoader, setShowLoader] = useState(true);
