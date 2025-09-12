@@ -35,10 +35,10 @@ const links = [
     src: "/images/booking.webp"
   },
   {
-  title: "Events",
-  href: "/events",
-  src: "/images/events.webp"
-}
+    title: "Events",
+    href: "/events",
+    src: "/images/events.webp"
+  }
 ]
 
 export default function Index() {
